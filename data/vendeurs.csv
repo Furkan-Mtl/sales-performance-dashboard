@@ -1,0 +1,41 @@
+id_vendeur;vendeur;id_equipe;equipe;manager;niveau;date_entree
+V001;Lucas A.;EQ1;Paris Nord;Sophie M.;Junior;2025-10-16
+V002;Emma H.;EQ2;Paris Sud;Karim B.;Confirmé;2026-01-29
+V003;Hugo D.;EQ3;Hauts-de-Seine;Julien R.;Junior;2024-08-16
+V004;Léa C.;EQ4;Val-de-Marne;Nadia L.;Senior;2025-11-23
+V005;Nathan B.;EQ5;Seine-Saint-Denis;Marc D.;Confirmé;2025-08-27
+V006;Chloé G.;EQ1;Paris Nord;Sophie M.;Junior;2024-01-31
+V007;Yanis V.;EQ2;Paris Sud;Karim B.;Senior;2024-08-26
+V008;Inès G.;EQ3;Hauts-de-Seine;Julien R.;Senior;2024-01-28
+V009;Adam N.;EQ4;Val-de-Marne;Nadia L.;Senior;2026-01-03
+V010;Sarah T.;EQ5;Seine-Saint-Denis;Marc D.;Confirmé;2024-08-13
+V011;Rayan F.;EQ1;Paris Nord;Sophie M.;Junior;2024-10-11
+V012;Manon K.;EQ2;Paris Sud;Karim B.;Confirmé;2025-12-15
+V013;Mehdi G.;EQ3;Hauts-de-Seine;Julien R.;Junior;2024-10-11
+V014;Camille D.;EQ4;Val-de-Marne;Nadia L.;Confirmé;2026-02-20
+V015;Thomas D.;EQ5;Seine-Saint-Denis;Marc D.;Confirmé;2024-04-04
+V016;Jade V.;EQ1;Paris Nord;Sophie M.;Confirmé;2025-01-02
+V017;Karim O.;EQ2;Paris Sud;Karim B.;Junior;2024-09-27
+V018;Lina M.;EQ3;Hauts-de-Seine;Julien R.;Junior;2025-07-03
+V019;Maxime J.;EQ4;Val-de-Marne;Nadia L.;Senior;2024-03-21
+V020;Clara L.;EQ5;Seine-Saint-Denis;Marc D.;Senior;2025-10-05
+V021;Samir C.;EQ1;Paris Nord;Sophie M.;Junior;2025-08-14
+V022;Julie J.;EQ2;Paris Sud;Karim B.;Junior;2024-02-16
+V023;Théo D.;EQ3;Hauts-de-Seine;Julien R.;Junior;2024-03-22
+V024;Nora O.;EQ4;Val-de-Marne;Nadia L.;Confirmé;2025-01-24
+V025;Bilal F.;EQ5;Seine-Saint-Denis;Marc D.;Confirmé;2025-10-12
+V026;Laura G.;EQ1;Paris Nord;Sophie M.;Confirmé;2025-01-14
+V027;Enzo C.;EQ2;Paris Sud;Karim B.;Confirmé;2025-11-17
+V028;Amira S.;EQ3;Hauts-de-Seine;Julien R.;Junior;2025-09-15
+V029;Louis F.;EQ4;Val-de-Marne;Nadia L.;Junior;2026-01-16
+V030;Océane I.;EQ5;Seine-Saint-Denis;Marc D.;Confirmé;2025-04-18
+V031;Ilyes H.;EQ1;Paris Nord;Sophie M.;Senior;2025-10-17
+V032;Anaïs B.;EQ2;Paris Sud;Karim B.;Confirmé;2025-12-02
+V033;Kevin K.;EQ3;Hauts-de-Seine;Julien R.;Junior;2024-08-22
+V034;Sofia C.;EQ4;Val-de-Marne;Nadia L.;Confirmé;2025-02-14
+V035;Mathis K.;EQ5;Seine-Saint-Denis;Marc D.;Senior;2024-08-04
+V036;Yasmine M.;EQ1;Paris Nord;Sophie M.;Confirmé;2024-08-05
+V037;Noah E.;EQ2;Paris Sud;Karim B.;Confirmé;2025-10-20
+V038;Elise H.;EQ3;Hauts-de-Seine;Julien R.;Junior;2024-09-28
+V039;Ryan S.;EQ4;Val-de-Marne;Nadia L.;Senior;2026-02-01
+V040;Margaux N.;EQ5;Seine-Saint-Denis;Marc D.;Senior;2024-09-26
