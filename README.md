@@ -2,14 +2,26 @@
 
 A Power BI dashboard to track the commercial performance of a direct sales company: revenue against targets, target achievement by team and sales rep, and the bonuses that follow from it.
 
-![Dashboard](images/dashboard.png)
+![Overview page](images/dashboard.png)
 
 > The data is **synthetic**: it was generated with a Python script to look like the activity of a real direct sales company (telecom and energy offers), without using any confidential data.
+
+## The report
+
+Two pages, both filtered by month and team (the filters are synchronised across pages).
+
+**Overview**: KPI cards, validated revenue against target month by month, achievement rate by team (green above target, orange from 80 % to 100 %, red below 80 %, with a 100 % reference line) and revenue by offer.
+
+**Sales reps**: a table of every rep with revenue, target, achievement rate and bonus, and a heat map of each rep's achievement rate month by month.
+
+![Sales reps page](images/vendeurs.png)
 
 ## Business questions
 
 - Is the sales team reaching its revenue targets, month by month?
 - Which teams are behind their targets, and by how much?
+- Which offers bring in the most revenue?
+- Which sales reps struggle, and in which months?
 - How much will be paid in bonuses, based on each sales rep's achievement rate?
 
 ## Key results
@@ -23,6 +35,8 @@ A Power BI dashboard to track the commercial performance of a direct sales compa
 
 - Revenue falls **below target in July and August** (summer holidays), then recovers from September.
 - **Paris Nord (95.5 %)** and **Hauts-de-Seine (90.0 %)** are below target, while Seine-Saint-Denis leads at 109.6 %.
+- **Fibre** is by far the largest offer (447K €), ahead of Box Pro (267K €).
+- The heat map shows what yearly totals hide: a rep can be well above target over the year and still have months below 80 %, which is why bonuses are computed month by month.
 
 ## Data
 
@@ -68,11 +82,16 @@ The bonus is computed **per sales rep and per month**, then summed: a good month
 | 100 % to 120 % | 5 % |
 | 120 % and above | 7 % |
 
+## Design choices
+
+- One colour code across the report: dark blue for neutral values, green, orange and red only for performance against target.
+- Revenue and target share the same axis scale, so the gap between them is never exaggerated.
+- Amounts use French formatting (1 258 500 €) through the measures' format settings.
+
 ## Next steps
 
-- Conditional colours (green above target, orange below).
-- Filters by month and team.
-- A sales rep page with individual bonuses and a heat map of monthly achievement.
+- Add the average basket and cancellation rate per sales rep.
+- Publish the report on Power BI Service.
 
 ## Tools
 
