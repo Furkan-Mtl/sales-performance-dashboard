@@ -18,11 +18,15 @@ Two pages, both filtered by month and team (the filters are synchronised across 
 
 ## Tableau version
 
-The same report is also available on **[Tableau Public](https://public.tableau.com/app/profile/furkan.mutlu/viz/Performancecommerciale/Vuedensemble)**, with the same two pages, the same filters and the same figures.
+The same report is also available on Tableau Public, with the same two pages, the same filters and the same figures: **[Overview](https://public.tableau.com/app/profile/furkan.mutlu/viz/Performancecommerciale/Vuedensemble)** and **[Sales reps](https://public.tableau.com/app/profile/furkan.mutlu/viz/Performancecommerciale/Vendeurs)**.
 
 - **Relationships:** targets are related to sales on two conditions, the sales rep and the month (computed from the sale date), so a target is never counted twice.
 - **Bonus with a LOD expression:** `{ FIXED [Id Vendeur], [Mois vente] : [CA validé] / [Objectif] }` computes each rep's monthly achievement rate, then the bonus tier is applied to each validated sale. The total matches the Power BI report exactly (55,930 €).
 - **Heat map:** a highlight table with a 4-step palette centred on 100 % (below 80 %, 80 to 100 %, 100 to 120 %, 120 % and above).
+
+![Tableau version, overview page](images/tableau-vue-ensemble.png)
+
+![Tableau version, sales reps page](images/tableau-vendeurs.png)
 
 ## Business questions
 
