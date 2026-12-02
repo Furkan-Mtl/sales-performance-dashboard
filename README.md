@@ -1,6 +1,6 @@
-# Sales performance dashboard (Power BI)
+# Sales performance dashboard (Power BI and Tableau)
 
-A Power BI dashboard to track the commercial performance of a direct sales company: revenue against targets, target achievement by team and sales rep, and the bonuses that follow from it.
+A dashboard, built in Power BI and rebuilt in Tableau, to track the commercial performance of a direct sales company: revenue against targets, target achievement by team and sales rep, and the bonuses that follow from it.
 
 ![Overview page](images/dashboard.png)
 
@@ -15,6 +15,14 @@ Two pages, both filtered by month and team (the filters are synchronised across 
 **Sales reps**: a table of every rep with revenue, target, achievement rate and bonus, and a heat map of each rep's achievement rate month by month.
 
 ![Sales reps page](images/vendeurs.png)
+
+## Tableau version
+
+The same report is also available on **[Tableau Public](https://public.tableau.com/app/profile/furkan.mutlu/viz/Performancecommerciale/Vuedensemble)**, with the same two pages, the same filters and the same figures.
+
+- **Relationships:** targets are related to sales on two conditions, the sales rep and the month (computed from the sale date), so a target is never counted twice.
+- **Bonus with a LOD expression:** `{ FIXED [Id Vendeur], [Mois vente] : [CA validé] / [Objectif] }` computes each rep's monthly achievement rate, then the bonus tier is applied to each validated sale. The total matches the Power BI report exactly (55,930 €).
+- **Heat map:** a highlight table with a 4-step palette centred on 100 % (below 80 %, 80 to 100 %, 100 to 120 %, 120 % and above).
 
 ## Business questions
 
@@ -91,8 +99,7 @@ The bonus is computed **per sales rep and per month**, then summed: a good month
 ## Next steps
 
 - Add the average basket and cancellation rate per sales rep.
-- Publish the report on Power BI Service.
 
 ## Tools
 
-Power BI Desktop (Power Query, DAX), Python (data generation).
+Power BI Desktop (Power Query, DAX), Tableau Public (relationships, LOD expressions), Python (data generation).
